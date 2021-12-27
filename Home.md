@@ -49,3 +49,7 @@ macOSLAPS includes built in logging that will log all events of the binary as it
  - [Joel Rennich](https://gitlab.com/Mactroll) - Security and `OpenDirectory` Contributor for assisting by taking questions and providing sample code for Changing the password in Active Directory and Saving the Password in the `System` keychain
  - Peter Szul - Quality Assurance Contributor whom determined that we need to test we can write to Active Directory before doing so.
  - **[The MacAdmins Community](https://macadmins.org)** - This project would not exist if it wasn't for everyone in the MacAdmins community who are all so friendly and willing to provide testing, insight and feedback on macOS management.
+
+#### Discussion
+
+There is a `#macOSLAPS` channel on the [MacAdmins Slack](https://macadmins.org] where you can ask questions and provide feedback.
