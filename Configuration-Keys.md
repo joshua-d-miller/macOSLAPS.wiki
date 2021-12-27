@@ -1,5 +1,3 @@
-#### Configuring macOSLAPS for your environment
-
 In order for macOSLAPS to function in your environment, you will need to configure some keys to ensure the password for your local administrator is changed accordingly. In an Active Directory environment you only need to configure the `LocalAdminAccount` key the `FirstPass` key if your administrator has a *secureToken*. For the **Local** method you would need to configure the keys above as well as the `Method` key.
 
 In the table below you can see a list of configurable keys and what they do.
