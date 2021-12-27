@@ -1,4 +1,4 @@
-# macOSLAPS (Local Administrator Password Solution)
+# macOSLAPS
 Swift binary that is installed on local macOS clients to perform randomization of a local administrator password on the device. Adds the functionality of LAPS for Windows to macOS clients.
 
 
