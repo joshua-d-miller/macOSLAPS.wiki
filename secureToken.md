@@ -4,7 +4,7 @@ In macOS 10.13, Apple switch their filesystem from `HFS+` to `APFS`. With this c
 
 #### What this means for your LAPS Admin
 
-Because of this change, your administrator most likely has a `secureToken`. To account for this change with macOSLAPS, the `FirstPass` key was introduced. This key allows the Apple Administrator to specify the first password of the newly created administrator account. macOSLAPS will use this password one time and then store all new passwords in the `System` keychain for future password changes. When a user has a `secureToken`, the old password *MUST* be known to macOSLAPS or the password change will fail.
+Because of this change, your administrator most likely has a `secureToken`. To account for this change with macOSLAPS, the `FirstPass` key was introduced. This key allows the Apple Administrator to specify the first password of the newly created administrator account. macOSLAPS will use this password one time and then store all new passwords in the `System` keychain for future password changes. When a user has a `secureToken`, the old password **MUST** be known to macOSLAPS or the password change will fail.
 
 #### 10.15 and beyond
 
