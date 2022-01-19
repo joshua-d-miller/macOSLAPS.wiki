@@ -13,7 +13,7 @@ In the table below you can see a list of configurable keys and what they do.
  | RemovePassChars    | String  | Exclude any characters you'd like from the randomly generated password | '              |
  | ExclusionSets      | Array   | Exclude any character set you'd like by specifying a string in an array. Options are `symbols`, `letters`, and/or `numbers` (Example: `<array><string>symbols</string></array>`) | |
  | PreferredDC|         String  | Set your preferred Domain Controller to connect to (Useful when you have RODCs) | |
- | FirstPass.         | String  | The password of your administrator currently before macOSLAPS begins. (Useful when your administrator has a * secureToken*)
+ | FirstPass          | String  | The password of your administrator currently before macOSLAPS begins. (Useful when your administrator has a *secureToken*)
  | Method             | String  | Which method to use when executing macOSLAPS.                          | AD             |
 
 These keys can be configured with a configuration profile which I would strongly recommend as the preferred method or as a PLIST. macOSLAPS will look in the following places for preferences configured on the system before resorting to default values:
