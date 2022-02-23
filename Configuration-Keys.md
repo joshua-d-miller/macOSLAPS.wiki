@@ -2,19 +2,19 @@ In order for macOSLAPS to function in your environment, you will need to configu
 
 In the table below you can see a list of configurable keys and what they do.
 
- |  Key               | Type    | Description                                                            | Default Value  |
- | ------------------ | ------  | ---------------------------------------------------------------------  | :------------: |
- | LocalAdminAccount  | String  | The *shortname* of the administrator account you would like to manage  | admin          |
- | DaysTillExpiration | Integer | The amount of days to wait until the password is considered expired    | 60             |
- | PasswordLength     | Integer | How many characters the randomly generated password should be          | 12             |
- | PasswordGrouping   | Integer | How many characters you want in each group before the separator        | 0              |
- | PasswordSeparator  | String  | What Password separtor you would like to use.                          | -              |
- | RemoveKeyChain     | Boolean | Remove the local admin keychains after password change                 | True           |
- | RemovePassChars    | String  | Exclude any characters you'd like from the randomly generated password | '              |
- | ExclusionSets      | Array   | Exclude any character set you'd like by specifying a string in an array. Options are `symbols`, `letters`, and/or `numbers` (Example: `<array><string>symbols</string></array>`) | |
- | PreferredDC|         String  | Set your preferred Domain Controller to connect to (Useful when you have RODCs) | |
- | FirstPass          | String  | The password of your administrator currently before macOSLAPS begins. (Useful when your administrator has a *secureToken*)
- | Method             | String  | Which method to use when executing macOSLAPS.                          | AD             |
+ |  Key               | Type    | Description                                                            | Default Value  | Other Value(s) |
+ | ------------------ | ------  | ---------------------------------------------------------------------  | :------------: | :----------:
+ | LocalAdminAccount  | String  | The *shortname* of the administrator account you would like to manage  | admin          | lapsadmin |
+ | DaysTillExpiration | Integer | The amount of days to wait until the password is considered expired    | 60             | 30 |
+ | PasswordLength     | Integer | How many characters the randomly generated password should be          | 12             | 30 |
+ | PasswordGrouping   | Integer | How many characters you want in each group before the separator        | 0              | 8 |
+ | PasswordSeparator  | String  | What Password separtor you would like to use.                          | -              | , [ |
+ | RemoveKeyChain     | Boolean | Remove the local admin keychains after password change                 | True           | False |
+ | RemovePassChars    | String  | Exclude any characters you'd like from the randomly generated password | '              | 1lLO0 |
+ | ExclusionSets      | Array   | Exclude any character set you'd like by specifying a string in an array. | | `<array><string>symbols</string></array>` |
+ | PreferredDC        | String  | Set your preferred Domain Controller to connect to (Useful when you have RODCs) | | servername.yourdomain.com
+ | FirstPass          | String  | The password of your administrator currently before macOSLAPS begins. (Useful when your administrator has a *secureToken*) | |
+ | Method             | String  | Which method to use when executing macOSLAPS.                          | AD             | Local |
 
 These keys can be configured with a configuration profile which I would strongly recommend as the preferred method or as a PLIST. macOSLAPS will look in the following places for preferences configured on the system before resorting to default values:
  - `/Library/Managed Preferences/edu.psu.macoslaps.plist` (**MDM**)
