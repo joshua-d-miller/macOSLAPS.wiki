@@ -15,6 +15,7 @@ In the table below you can see a list of configurable keys and what they do.
  | PreferredDC        | String  | Set your preferred Domain Controller to connect to (Useful when you have RODCs) | | servername.yourdomain.com
  | FirstPass          | String  | The password of your administrator currently before macOSLAPS begins. (Useful when your administrator has a *secureToken*) | |
  | Method             | String  | Which method to use when executing macOSLAPS.                          | AD             | Local |
+ | PasswordRequirements | Dictionary | A dictionary that allows you to specify the password requirements. There are 4 keys `Lowercase`, `Uppercase`, `Number` and `Symbol`. For each you specify an integer for the amount of each that you would like in your password. | | `<key>PasswordRequirements</key><dict><key>Lowercase</key><integer>1</integer><key>Uppercase</key><integer>1</integer><key>Number</key<integer>1</integer><key>Symbol</key><integer>1</integer></dict>`
 
 These keys can be configured with a configuration profile which I would strongly recommend as the preferred method or as a PLIST. macOSLAPS will look in the following places for preferences configured on the system before resorting to default values:
  - `/Library/Managed Preferences/edu.psu.macoslaps.plist` (**MDM**)
