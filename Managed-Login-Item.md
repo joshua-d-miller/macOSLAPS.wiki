@@ -58,7 +58,7 @@ Next you will want to create a payload for Managed Login Items and add `edu.psu.
 With the combined profiles the LaunchDaemon will remain enabled and the user will not be able to disable it. The notifications for when a Managed Login Item will also be silenced which may prove useful for other applications on the system as well.
 
 ### MDM Method
-With this method you can rely on your MDM Provider of choice to execute macOSLAPS periodically. In this example I will use Jamf Pro. In Jamf Pro we can create a policy that simply runs the Command `/usr/local/bin/macOSLAPS` on a daily basis or even a weekly basis if your password retention policy is longer for the admin account.
+With this method you can rely on your MDM Provider of choice to execute macOSLAPS periodically. In this example I will use Jamf Pro. In Jamf Pro we can create a policy that simply runs the Command `/usr/local/laps/macOSLAPS` on a daily basis or even a weekly basis if your password retention policy is longer for the admin account.
 
 Additionally while using this method you are going to want to disable the LaunchDaemon from installing which you now do in macOSLAPS 3.0.0 and above by specifying an `InstallerChoices.xml`. This file is placed alongside the PKG install when installing and with the example below will prevent the LaunchDaemon from installing. Additionally, if you would rather just remove the LaunchDaemon you could specify a Post Install script that simply removes `/Library/LaunchDaemons/edu.psu.macoslaps-check.plist`.
 **InstallerChoices.xml**
