@@ -52,4 +52,4 @@ macOSLAPS includes built in logging that will log all events of the binary as it
 
 #### Discussion
 
-There is a `#macOSLAPS` channel on the [MacAdmins Slack](https://macadmins.org) where you can ask questions and provide feedback.
+There is a `#laps` channel on the [MacAdmins Slack](https://macadmins.org) where you can ask questions and provide feedback.
