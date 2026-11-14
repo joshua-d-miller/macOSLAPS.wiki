@@ -1,3 +1,6 @@
+> **📘 macOSLAPS 4.0 has new documentation: [joshua-d-miller.com/macOSLAPS](https://joshua-d-miller.com/macOSLAPS/).**
+> This wiki describes **macOSLAPS 3.x** and is no longer updated. Upgrading? Read [Upgrading from 3.x](https://joshua-d-miller.com/macOSLAPS/upgrading/) first.
+
 ## Managed Login Item
 If you are using macOSLAPS on macOS Ventura or higher you may have noticed that you receive a notification stating that `Joshua Miller` has added a login item. This is due to macOSLAPS using a LaunchDaemon to periodically run throughout the day and Apple's new stance on privacy settings with items that run in the background. These items can be managed under `System Settings-->General-->Login Items`
 
