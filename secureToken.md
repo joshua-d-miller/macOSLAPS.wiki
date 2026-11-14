@@ -1,3 +1,6 @@
+> **📘 macOSLAPS 4.0 has new documentation: [joshua-d-miller.com/macOSLAPS](https://joshua-d-miller.com/macOSLAPS/).**
+> This wiki describes **macOSLAPS 3.x** and is no longer updated. Upgrading? Read [Upgrading from 3.x](https://joshua-d-miller.com/macOSLAPS/upgrading/) first.
+
 #### Introduction
 
 In macOS 10.13, Apple switch their filesystem from `HFS+` to `APFS`. With this change, all users that are either FileVault enabled or have the ability to modify the disk in recovery are supplied with what is called a `secureToken`. This **token** is vital to the operation of the account having the ability to modify current, add and remove FileVault users or authorized users in the Recovery partition.
