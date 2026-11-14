@@ -1,3 +1,6 @@
+> **📘 macOSLAPS 4.0 has new documentation: [joshua-d-miller.com/macOSLAPS](https://joshua-d-miller.com/macOSLAPS/).**
+> This wiki describes **macOSLAPS 3.x** and is no longer updated. Upgrading? Read [Upgrading from 3.x](https://joshua-d-miller.com/macOSLAPS/upgrading/) first.
+
 In order for macOSLAPS to function in your environment, you will need to configure some keys to ensure the password for your local administrator is changed accordingly. In an Active Directory environment you only need to configure the `LocalAdminAccount` key the `FirstPass` key if your administrator has a *secureToken*. For the **Local** method you would need to configure the keys above as well as the `Method` key.
 
 In the table below you can see a list of configurable keys and what they do.
